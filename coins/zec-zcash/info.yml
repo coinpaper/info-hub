@@ -22,8 +22,7 @@ blockchain:
   organization_structure: Semi-centralized
   development_status: Working product
 explorers:
-- https://explorer.zcha.in/
-- https://zcashnetwork.info/
+- https://zecblock.com/
 whitepaper:
   abstract: "Zcash is a decentralized and open-source cryptocurrency that provides\
     \ strong privacy protections. Shielded transactions hide the sender, recipient,\
